@@ -5,9 +5,8 @@ Ini adalah pusat dokumentasi dan materi untuk Kelas Dasar Pemrograman RakitCode 
 Selamat Berpetualang!
 
 ## Daftar Materi
-
-* **[Prerequisite](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Modul-0---Pengenalan-Pemrograman)**
-* **[Modul 0 - Pengenalan Bahasa C](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Prerequisite)**
+* **[Prerequisite](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Prerequisite)**
+* **[Modul 0 - Pengenalan Bahasa C](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Modul-0---Pengenalan-Pemrograman)**
 
 > Bareng RakitCode, Belajar Coding Jadi Gampang 🚀
 
