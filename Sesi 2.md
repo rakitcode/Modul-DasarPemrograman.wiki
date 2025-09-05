@@ -1,6 +1,6 @@
 <div align="center">
 
-# Modul 0: Pengenalan Pemrograman
+# Sesi 2: Dasar Pemrograman C
 
 </div>
 
