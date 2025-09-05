@@ -6,7 +6,8 @@ Selamat Berpetualang!
 
 ## Daftar Materi
 * **[Prerequisite](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Prerequisite)**
-* **[Modul 0 - Pengenalan Bahasa C](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Modul-0---Pengenalan-Pemrograman)**
+* **[Sesi 1 - Pengenalan Pemrograman dan Algoritma Dasar](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Modul-0---Pengenalan-Pemrograman)**
+* **[Sesi 2 - Dasar Pemrograman C](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Modul-0---Pengenalan-Pemrograman)**
 
 > Bareng RakitCode, Belajar Coding Jadi Gampang 🚀
 
