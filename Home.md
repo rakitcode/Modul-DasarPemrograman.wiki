@@ -8,6 +8,8 @@ Selamat Berpetualang!
 * **[Prerequisite](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Prerequisite)**
 * **[Sesi 1 - Pengenalan Pemrograman dan Algoritma Dasar](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-1)**
 * **[Sesi 2 - Dasar Pemrograman C](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-2)**
+* **[Sesi 3 - Percabangan](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-3)**
+* **[Sesi 4 - Perulangan](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-4)**
 
 > Bareng RakitCode, Belajar Coding Jadi Gampang 🚀
 
