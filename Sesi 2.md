@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sesi 2: Dasar Pemrograman C
+# Sesi 2 - Dasar Pemrograman C
 
 </div>
 

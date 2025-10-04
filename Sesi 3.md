@@ -1,4 +1,4 @@
-# Modul 1 - Percabangan 🔀
+# Sesi 3 - Percabangan 🔀
 
 ## Apa itu Percabangan?
 

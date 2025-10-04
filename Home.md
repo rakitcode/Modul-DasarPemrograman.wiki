@@ -10,6 +10,7 @@ Selamat Berpetualang!
 * **[Sesi 2 - Dasar Pemrograman C](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-2)**
 * **[Sesi 3 - Percabangan](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-3)**
 * **[Sesi 4 - Perulangan](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-4)**
+* **[Sesi 5 - Array & String](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-5)**
 
 > Bareng RakitCode, Belajar Coding Jadi Gampang 🚀
 

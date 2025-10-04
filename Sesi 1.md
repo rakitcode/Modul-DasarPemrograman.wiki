@@ -1,4 +1,4 @@
-# Sesi 1: Pengenalan Pemrograman dan Algoritma Dasar
+# Sesi 1 - Pengenalan Pemrograman dan Algoritma Dasar
 
 
 ## Materi Pembelajaran
